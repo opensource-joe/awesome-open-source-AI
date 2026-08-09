@@ -32,7 +32,7 @@ AI agents that read, write, and run code. The closest analog to tools like Claud
 - [OpenHands](https://github.com/OpenHands/OpenHands) (TypeScript/Python) - open platform for AI software-development agents; active, beginner-friendly issue tracker.
 - [Aider](https://github.com/Aider-AI/aider) (Python) - AI pair programming in your terminal, tightly integrated with git.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) (Python) - agent that resolves real GitHub issues, from the SWE-bench team.
-- [Goose](https://github.com/aaif-goose/goose) (Rust) - extensible local AI agent for engineering tasks.
+- [Goose](https://github.com/block/goose) (Rust) - extensible local AI agent for engineering tasks.
 
 ## Model Context Protocol (MCP)
 
