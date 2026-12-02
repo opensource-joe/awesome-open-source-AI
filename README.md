@@ -41,6 +41,8 @@ The open standard for connecting AI models to tools and data. A high-leverage, f
 - [Python SDK](https://github.com/modelcontextprotocol/python-sdk) - Build MCP clients and servers in Python (Python).
 - [TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Build MCP clients and servers in TypeScript (TypeScript).
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Analyze local video structure and export editable VFML projects through a stdio MCP server (TypeScript/Python).
 ## LLM tooling and CLIs
 
 Practical tools for working with LLMs day to day. A friendly on-ramp for first contributions.
