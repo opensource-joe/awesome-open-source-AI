@@ -47,6 +47,7 @@ Practical tools for working with LLMs day to day. A friendly on-ramp for first c
 
 - [llm](https://github.com/simonw/llm) - CLI and Python library for running prompts across models, with a rich plugin ecosystem (Python).
 - [Datasette](https://github.com/simonw/datasette) - Explore and publish data; growing set of LLM/AI plugins (Python).
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway and token relay with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing (Go).
 
 ## Inference and serving
 
